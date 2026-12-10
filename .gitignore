@@ -1,0 +1,10 @@
+.env
+.env.*
+*.key
+*.pem
+*password*
+*secret*
+*.nmap
+*.pcap
+*.pcapng
+*.nessus
